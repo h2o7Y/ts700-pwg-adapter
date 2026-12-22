@@ -8,6 +8,10 @@ La Canon giraba el papel, pero imprimía las dos páginas en hojas distintas y d
 
 > **Antes de empezar** · La Canon tiene que estar conectada por USB al ordenador en el que vas a imprimir. Si está enchufada al primer PC y el segundo solo la ve por red, detente aquí. El puerto local del primer PC no es accesible desde el segundo. Este procedimiento no configura Wi-Fi ni comparte impresoras.
 
+## Si Linux Printing Support recorta el lado derecho
+
+Si la vista previa sale bien pero la imagen horizontal se corta en el papel, consulta la [propuesta de corrección en Linux Printing Support](https://github.com/boss2236/linux-printing-support/pull/1) y la [rama de prueba](https://github.com/h2o7Y/linux-printing-support/tree/fix/landscape-sheets). El cambio gira la hoja antes de enviar el PDF a CUPS. El adaptador se ocupa del formato de impresión. Puedes usar cada proyecto por separado.
+
 ## 1. Preparar el equipo
 
 Abre una terminal en la carpeta del proyecto que contiene `build.py`. Ejecuta los comandos de esta guía desde esa carpeta. Usa Konsole en tu sesión de KDE. No necesitas Linux Printing Support ni copiar nada de la configuración del primer PC.

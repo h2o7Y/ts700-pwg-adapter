@@ -12,6 +12,10 @@ On Fedora 45 KDE with a USB-connected TS705a, the original IPP Everywhere queue 
 
 The public build adds device selection, input checks and installation handling. The original hardware verified UUID detection in v2. The revised build was tested with isolated CUPS 2.4.21 and simulated printers and user service management. Please verify it on paper before making this your default. Other models, Wi-Fi, CUPS 3 and all media combinations remain unverified.
 
+## Landscape clipping in Linux Printing Support
+
+If the preview looks right but the printed page is missing its right edge, see [Linux Printing Support PR #1](https://github.com/boss2236/linux-printing-support/pull/1) and the [branch for testing](https://github.com/h2o7Y/linux-printing-support/tree/fix/landscape-sheets). The proposed change rotates wide sheets before the app sends its PDF to CUPS. The adapter handles the raster format separately. You can use either project independently.
+
 ## Scope
 
 Use a **trusted single-user Linux desktop** running systemd and CUPS 2.4, with Python 3.11+ and the printer connected to this computer by USB. You need a working ipp-usb device with a stable printer UUID, 600 dpi PWG Raster, sgray_8, rotated sheet back, A4 and short-edge duplex. The adapter checks these capabilities. It only considers local ipp-usb ports in the 60000–65535 range.
